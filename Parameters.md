@@ -21,9 +21,9 @@ The following parameters are used in the CloudFormation template file and by som
 * cloudformation/parameters/amiId :   [ID of the ami that CloudFormation uses to build the EC2 instance]
 * lapse/pause/mins :   [number of minutes to wait before verifying that the stack was created succesfully]
 * lapse/loop/mins :   [frequency, in minutes, of cyclic email notifications reminding users to delete stack after use]
-* rules/verify/name :   bastion_stack_wait
+* rules/verify/name :   _bastion_stack_wait_
 * rules/verify/target/arn :  [full arn of "bastion_Stack_verify" lambda]
 * rules/verify/target/id :   [Id of the EventBridge verify rule's verify target]
-* rules/reminder/name :   bastion_revoke_reminder_loop
+* rules/reminder/name :   _bastion_revoke_reminder_loop_
 * rules/reminder/target/arn :   [full arn of "bastion_Email_Send" lambda]
-rules/reminder/target/id :   [Id of the EventBridge reminder rule's verify target]
+* rules/reminder/target/id :   [Id of the EventBridge reminder rule's verify target]
